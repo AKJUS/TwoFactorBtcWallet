@@ -80,10 +80,10 @@
       <!-- Third-party dependencies -->
       <sc-light-jdk15on.version>1.47.0.2</sc-light-jdk15on.version>
       <easymock.version>3.0</easymock.version>
-      <junit.version>4.11</junit.version>
+      <junit.version>4.13.1</junit.version>
       <slf4j.version>1.7.5</slf4j.version>
-      <derby.version>10.8.2.2</derby.version>
-      <protobuf.version>2.5.0</protobuf.version>
+      <derby.version>10.17.1.0</derby.version>
+      <protobuf.version>3.25.5</protobuf.version>
       <netty.version>3.6.3.Final</netty.version>
       <generated.sourceDirectory>gen</generated.sourceDirectory>
     </properties>
